@@ -1,0 +1,21 @@
+# Local scan data and generated outputs
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.heif
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
